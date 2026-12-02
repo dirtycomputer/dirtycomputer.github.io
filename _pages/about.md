@@ -243,6 +243,7 @@ Paper · [arXiv](https://arxiv.org/abs/2403.05246) · [Code](https://github.com/
 
 <span class='anchor' id='invited-talks'></span>
 # 💬 Invited Talks
+- *2026.11.24*, Invited speaker at the [HSBC](https://www.hsbc.com.cn/) Emerging Talent monthly session. I discussed recursive self-improvement in AI, how to evaluate gains in model capabilities, and the role of human oversight in financial services.
 - *2026.03*, Shanghai, China. Guest speaker at iLearn Techtube, [HSBC Shanghai](https://www.hsbc.com.cn/), on the topic of "AI Agent: Practical and Deployable Intelligent Agent Design", together with [Shoujing (Sherwin) Zhu](https://www.linkedin.com/in/shoujing-z-114a4b212/) and [Torres (Haorong) Yao](https://www.linkedin.com/in/torresyao/).
 - *2023.12*, Istanbul, Turkey. Keynote speaker at [IEEE BIBM 2023](https://bidma.cpsc.ucalgary.ca/IEEE-BIBM-2023/documents/BIBM2023-Program-1208.pdf) on "Leveraging Frequency Domain Learning in 3D Coronary Segmentation."
 <!-- - *2021.03*, Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  \| [\[video\]](https://github.com/) 
