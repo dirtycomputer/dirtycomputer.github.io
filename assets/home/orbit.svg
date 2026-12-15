@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+<defs><linearGradient x1="4" y1="42" x2="42" y2="4" gradientUnits="userSpaceOnUse" id="arc"><stop stop-color="#528efb"/><stop offset=".63" stop-color="#95d8ff"/><stop offset="1" stop-color="#f7fbff"/></linearGradient></defs>
+<g stroke="url(#arc)" stroke-width="1.7" stroke-linecap="round">
+<circle cx="24" cy="24" r="15.7" stroke-dasharray="80 19" transform="rotate(-22 24 24)"/>
+<ellipse cx="24" cy="24" rx="23.7" ry="6.8" transform="rotate(-32 24 24)"/>
+</g>
+<path d="M37 3c.9 6.1 1.8 7 8 8-6.2.9-7.1 1.8-8 8-1-6.2-1.9-7.1-8-8 6.1-1 7-1.9 8-8Z" fill="#bce6ff"/>
+</svg>
