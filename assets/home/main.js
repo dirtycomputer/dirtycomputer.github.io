@@ -53,11 +53,12 @@ document.addEventListener('focusin',event=>{
  if(!event.target.closest('.mast')) setMenu(false)
 })
 const sections = $$('main>section')
-const currentLinks = $$('nav>a')
+const currentLinks = $$('#main-nav>a, .reach')
 const bar = $('.topbar')
 function highlight(){
  bar.classList.toggle('scrolled',window.scrollY>5)
- const current = sections.filter(s=>s.getBoundingClientRect().top <= bar.offsetHeight+100).pop() || sections[0]
+ const atEnd=scrollY+innerHeight>=document.documentElement.scrollHeight-2
+ const current = atEnd?sections.at(-1):sections.filter(s=>s.getBoundingClientRect().top <= bar.offsetHeight+100).pop() || sections[0]
  currentLinks.forEach(link=>{
   if(link.hash==='#'+current.id)link.setAttribute('aria-current','location')
   else link.removeAttribute('aria-current')
@@ -168,11 +169,12 @@ function preferences(){
  label('#copy','Copy email address','复制邮箱地址')
  label('#language','切换至中文','Switch to English')
  label('#query','Search publications','搜索论文')
- label('.close','Close','关闭')
+ label('#viewer .close','Close','关闭')
+ label('.finish','Close','关闭')
  label('.categories','Research topic','研究方向')
  label('#main-nav','Main navigation','主导航')
  input.placeholder=lang('Search papers','搜索论文')
- $('meta[name="theme-color"]').content=dark?'#060c16':'#f4f8fc'
+ $('meta[name="theme-color"]').content=dark?'#101816':'#ffffff'
  document.title=lang('Xinyuan Wang 王新元 | Fudan University','王新元 Xinyuan Wang | 复旦大学')
 }
 $('#language').onclick=()=>{
@@ -204,3 +206,14 @@ if('IntersectionObserver' in window){
  },{rootMargin:'300px'})
  observer.observe($('#citations'))
 }else refreshCitations()
+
+const film = $('#film'), video=$('video',film)
+$('.watch').onclick=()=>{
+ if(!video.src) video.src='assets/home/research.mp4'
+ video.textTracks[0].mode=cn()?'showing':'disabled'
+ film.showModal()
+ video.play().catch(()=>{}) // Native controls stay available if autoplay is blocked.
+}
+$('.finish').onclick=()=>film.close()
+film.addEventListener('click',e=>{if(e.target===film)film.close()})
+film.addEventListener('close',()=>video.pause())

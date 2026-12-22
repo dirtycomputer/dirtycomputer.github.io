@@ -155,67 +155,10 @@ function lunarPhase(ms) {
   }
  })
 
- // These paths are decorative. The lunar phase above is calculated independently.
- const sky=$('.sky'),pause=$('#sky-time')
- const orbits=$$('.orbiter')
- const group=$('.glints')
- const dots=[]
- let seed=77
- const random=()=>((seed=(seed*16807)%2147483647)/2147483647)
- for(let i=0;i<36;i++){
-  const x=360+random()*1660,y=45+random()*493
-  if(Math.hypot(x-1479,y-306)<189)continue
-  const star=document.createElementNS('http://www.w3.org/2000/svg','circle')
-  star.setAttribute('cx',x);star.setAttribute('cy',y)
-  star.setAttribute('fill',i%4===3?'#ffdfba':'#d3e8ff')
-  star.setAttribute('r',.75+1.1*random())
-  group.appendChild(star)
-  dots.push(star)
- }
- const reduced=matchMedia('(prefers-reduced-motion: reduce)')
- let stopped=reduced.matches, inView=true, handle=null,prev=0,elapsed=0
- try{if(localStorage.getItem('xw-still')==='yes')stopped=true}catch{}
- function refreshControls(){
-  label('#sky-time',stopped?'Play motion':'Pause motion',stopped?'播放星轨':'暂停星轨')
-  pause.title=pause.getAttribute('aria-label')
-  pause.setAttribute('aria-pressed',String(stopped))
+ function labels(){
   label('#lunar .dismiss','Close','关闭')
   label('#moon-scrub','Date','观测日期')
  }
- function renderSky(t){
-  const angle=2.62+t*.038
-  const a2=-.59-t*.026
-  const u=(.285+t*.006)%1
-  orbits[0].setAttribute('transform','translate('+395*Math.cos(angle)+' '+108*Math.sin(angle)+')')
-  orbits[1].setAttribute('transform','translate('+456*Math.cos(a2)+' '+125*Math.sin(a2)+')')
-  const q=(a,b,c)=>(1-u)**2*a+2*(1-u)*u*b+u*u*c
-  orbits[2].setAttribute('transform','translate('+q(903,1362,1997)+' '+q(65,456,485)+')')
-  orbits[2].style.opacity=Math.min(1,10*u,10*(1-u))
-  dots.forEach((dot,i)=>{dot.style.opacity=(.44+.36*Math.sin(i*3.3+t*(.6+i%5*.19))).toFixed(2)})
- }
- function step(now){
-  if(now-prev>45){
-   if(prev)elapsed+=Math.min(100,now-prev)*.001
-   prev=now
-   renderSky(elapsed)
-  }
-  handle=requestAnimationFrame(step)
- }
- function sync(){
-  cancelAnimationFrame(handle)
-  prev=0
-  if(!stopped&&inView&&!document.hidden&&!dialog.open)handle=requestAnimationFrame(step)
-  refreshControls()
- }
- pause.onclick=()=>{stopped=!stopped;remember('still',stopped?'yes':'no');sync()}
- reduced.addEventListener('change',()=>{if(reduced.matches){stopped=true;sync()}})
- $('#language').addEventListener('click',refreshControls)
- document.addEventListener('visibilitychange',sync)
- dialog.addEventListener('close',sync)
- trigger.addEventListener('click',sync)
- if('IntersectionObserver' in window){
-  new IntersectionObserver(([entry])=>{inView=entry.isIntersecting;sync()}).observe(sky)
- }
- renderSky(0)
- sync()
+ $('#language').addEventListener('click',labels)
+ labels()
 })()

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 142" fill="none" stroke="#29735e" stroke-width=".72" stroke-linejoin="round">
+ <defs>
+  <pattern id="mesh" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5V0H5" opacity=".65"/></pattern>
+  <pattern id="dots" width="3" height="3" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".5" fill="#347462" stroke="none"/></pattern>
+ </defs>
+ <path d="M47 42V103M183 42V103M115 11V72M115 72V132" stroke-dasharray="2 2"/>
+ <g transform="translate(115 102) scale(1 .44) rotate(45)">
+  <rect x="-48" y="-48" width="96" height="96" fill="#aeecf6"/>
+  <rect x="-48" y="-48" width="96" height="96" fill="url(#mesh)"/>
+  <path d="M-37 -34H-8V-28H-37ZM-37 -16H36M-37 -6H16M-37 4H27M-37 14H36M-37 24H15M-37 34H32" stroke-width="2"/>
+ </g>
+ <g transform="translate(115 72) scale(1 .44) rotate(45)">
+  <rect x="-48" y="-48" width="96" height="96" fill="#ccfa95"/>
+  <rect x="-48" y="-48" width="96" height="96" fill="url(#mesh)"/>
+  <path d="M-37 -34H-8V-28H-37ZM-37 -16H36M-37 -6H16M-37 4H27M-37 14H36M-37 24H15M-37 34H32" stroke-width="2"/>
+ </g>
+ <g transform="translate(115 42) scale(1 .44) rotate(45)">
+  <rect x="-48" y="-48" width="96" height="96" fill="#e3faff"/>
+  <rect x="-48" y="-48" width="96" height="96" fill="url(#mesh)"/>
+  <path d="M-37 -34H-8V-28H-37ZM-37 -16H36M-37 -6H16M-37 4H27M-37 14H36M-37 24H15M-37 34H32" stroke-width="2"/>
+ </g>
+</svg>

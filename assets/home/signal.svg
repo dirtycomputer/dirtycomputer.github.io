@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 142" fill="none" stroke="#29735e" stroke-width=".72" stroke-linejoin="round">
+ <defs>
+  <pattern id="mesh" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5V0H5" opacity=".65"/></pattern>
+  <pattern id="dots" width="3" height="3" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".5" fill="#347462" stroke="none"/></pattern>
+ </defs>
+ <path d="M10 102Q91 37 82 93C73 134 43 121 59 104S121 110 149 62" stroke-dasharray="2 3"/>
+ <path d="M20 56H213M45 13V131M197 8V129M21 112H216" opacity=".45" stroke-dasharray="1 3"/>
+ <path d="M41 56L197 17L155 112L110 84L88 106L83 68Z" fill="#effcfa"/>
+ <path d="M41 56L197 17L155 112L110 84L88 106L83 68Z" fill="url(#mesh)"/>
+ <path d="M83 68L197 17L88 106Z" fill="#a8ebed"/>
+ <path d="M83 68L197 17L88 106Z" fill="url(#dots)"/>
+ <path d="M88 106L110 84L95 76L197 17Z" fill="#bef684"/>
+ <path d="M95 76L197 17L155 112Z" fill="#dcf8fe"/>
+ <path d="M95 76L197 17L155 112Z" fill="url(#mesh)"/>
+ <path d="M195 15h4v4h-4zM153 110h4v4h-4zM39 54h4v4h-4z" fill="#346950"/>
+</svg>

@@ -7,38 +7,40 @@ redirect_from:
   - /about.html
 ---
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Xinyuan Wang 王新元 | Fudan University</title>
 <meta name="description" content="Xinyuan Wang (王新元), PhD student at Fudan University. Research on multimodal large language models, post-training, AI safety, and computer vision.">
-<meta name="theme-color" content="#060c16">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="Xinyuan Wang 王新元 | Fudan University">
 <link rel="canonical" href="https://dirtycomputer.github.io/">
 <meta property="og:url" content="https://dirtycomputer.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:description" content="Research, publications, news, and contact information. Multimodal language models, post-training, AI safety, and computer vision.">
-<meta property="og:image" content="https://dirtycomputer.github.io/assets/home/eclipse.webp">
-<link rel="icon" href="assets/home/orbit.svg" type="image/svg+xml">
-<link rel="preload" as="font" crossorigin type="font/woff2" href="assets/home/fonts/spacegrotesk.woff2">
+<meta property="og:image" content="https://dirtycomputer.github.io/assets/home/orbit-poster.webp">
+<link rel="icon" href="assets/home/orbit.svg?v=2" type="image/svg+xml">
+<link rel="preload" as="font" crossorigin type="font/woff2" href="assets/home/fonts/ibmplexmono.woff2">
 <link rel="preload" as="font" crossorigin type="font/woff2" href="assets/home/fonts/dmsans.woff2">
-<link rel="preload" as="image" href="assets/home/eclipse.webp">
+<link rel="preload" as="image" href="assets/home/orbit-poster.webp">
 <script>
 document.documentElement.classList.add('js');
 try {
- if(localStorage.getItem('xw-cosmos-theme')==='light') document.documentElement.dataset.theme='light';
+ if(localStorage.getItem('xw-cosmos-theme')==='dark') document.documentElement.dataset.theme='dark';
  if(localStorage.getItem('xw-lang')==='zh-CN') document.documentElement.lang='zh-CN';
 } catch {}
 </script>
-<link rel="stylesheet" href="assets/home/main.css?v=9">
-<script src="assets/home/main.js?v=3" defer></script>
-<script src="assets/home/lunar.js" defer></script>
-<script src="assets/home/experience.js?v=2" defer></script>
-<script src="assets/home/stardust.js?v=3" defer></script>
+<link rel="stylesheet" href="assets/home/main.css?v=10">
+<script src="assets/home/main.js?v=4" defer></script>
+<script src="assets/home/lunar.js?v=2" defer></script>
+<script src="assets/home/experience.js?v=3" defer></script>
+<script src="assets/home/orbit.js" defer></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" class="defs" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4q0-1.8 1.8-.9l14 8q1.5.9 0 1.8l-14 8Q6 21.8 6 20Z"/></symbol>
 <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
 <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.7 13.4A9 9 0 1 1 10.6 3.2 7.1 7.1 0 0 0 20.7 13.4Z"/></symbol>
 <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4.3 4.3l1.5 1.5m12.4 12.4 1.5 1.5m0-15.4-1.5 1.5M5.8 18.2l-1.5 1.5"/></symbol>
@@ -71,78 +73,26 @@ try {
    <a href="#experience"><span lang="en">Experience</span><span lang="zh-CN">经历</span></a>
    <div class="more">
     <button type="button" id="more" aria-controls="more-links" aria-expanded="false"><span lang="en">More</span><span lang="zh-CN">更多</span> <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></button>
-    <div class="dropdown" id="more-links" hidden><a href="#education"><span lang="en">Education</span><span lang="zh-CN">教育背景</span></a><a href="#honors-awards"><span lang="en">Honors &amp; awards</span><span lang="zh-CN">荣誉与奖励</span></a><a href="#academic-service"><span lang="en">Academic service</span><span lang="zh-CN">学术服务</span></a><a href="#teaching"><span lang="en">Teaching</span><span lang="zh-CN">教学经历</span></a><a href="#invited-talks"><span lang="en">Invited talks</span><span lang="zh-CN">受邀报告</span></a><a href="#collaborators"><span lang="en">Collaborators</span><span lang="zh-CN">合作伙伴</span></a><a href="#contact"><span lang="en">Contact</span><span lang="zh-CN">联系我</span></a></div>
+    <div class="dropdown" id="more-links" hidden><a href="#education"><span lang="en">Education</span><span lang="zh-CN">教育背景</span></a><a href="#honors-awards"><span lang="en">Honors &amp; awards</span><span lang="zh-CN">荣誉与奖励</span></a><a href="#academic-service"><span lang="en">Academic service</span><span lang="zh-CN">学术服务</span></a><a href="#teaching"><span lang="en">Teaching</span><span lang="zh-CN">教学经历</span></a><a href="#invited-talks"><span lang="en">Invited talks</span><span lang="zh-CN">受邀报告</span></a><a href="#collaborators"><span lang="en">Collaborators</span><span lang="zh-CN">合作伙伴</span></a><a href="#assistants"><span lang="en">Research assistants</span><span lang="zh-CN">科研助理</span></a></div>
    </div>
   </nav>
   <div class="tools">
    <button type="button" id="language"><span lang="en">中文</span><span lang="zh-CN">EN</span></button>
    <i></i>
    <button type="button" id="theme" aria-label="Dark mode"><svg class="icon" aria-hidden="true"><use href="#i-moon"/></svg><svg class="icon" aria-hidden="true"><use href="#i-sun"/></svg></button>
+   <a class="reach" href="#contact"><span lang="en">Get in touch</span><span lang="zh-CN">联系我</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
    <button type="button" id="menu" aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
   </div>
  </div>
 </header>
 <main>
- <section id="about-me" class="journey">
-  <div class="hero">
-  <div class="sky" aria-hidden="true">
-   <div class="panorama">
-    <svg class="orbital" viewBox="0 0 2041 770" fill="none" aria-hidden="true">
-     <defs>
-      <mask id="eclipse-mask"><rect width="2041" height="770" fill="white"/><circle cx="1479" cy="306" r="169" fill="black"/></mask>
-      <linearGradient id="tail" x1="0%" y1="0%" x2="100%" y2="0%"><stop stop-color="#bbdbff" stop-opacity="0"/><stop offset=".24" stop-color="#d8eaff" stop-opacity=".6"/><stop offset=".81" stop-color="#d8eaff" stop-opacity=".5"/><stop offset="1" stop-color="#e2edff" stop-opacity="0"/></linearGradient>
-      <radialGradient id="bloom"><stop stop-color="white"/><stop offset=".15" stop-color="#bde3ff" stop-opacity=".8"/><stop offset="1" stop-color="#82caff" stop-opacity="0"/></radialGradient>
-      <g id="pearl"><circle r="15" fill="url(#bloom)"/><circle r="3.6" fill="#e6f3ff"/></g>
-     </defs>
-     <g mask="url(#eclipse-mask)">
-       <g transform="translate(1479 306) rotate(-19)">
-        <ellipse rx="395" ry="108" stroke="#c1ddf3" opacity=".36" stroke-width="1"/>
-        <ellipse rx="456" ry="125" stroke="url(#tail)" stroke-width="1.7" stroke-linecap="round" stroke-dasharray=".6 9"/>
-        <g class="orbiter" transform="translate(-341 54)"><use href="#pearl"/></g>
-        <g class="orbiter" transform="translate(328 -60)"><use href="#pearl"/></g>
-       </g>
-       <path d="M 903 65 Q 1362 456 1997 485" stroke="url(#tail)" stroke-width="1.1" opacity=".75"/>
-       <g class="orbiter" transform="translate(1176 256)"><use href="#pearl"/></g>
-     </g>
-     <g class="glints"></g>
-    </svg>
-   </div>
-  </div>
-  <canvas class="stardust" aria-hidden="true"></canvas>
-  <div class="sky-caption" aria-hidden="true">
-   <div><span lang="en">The light shifts.</span><span lang="zh-CN">光影流转</span></div>
-   <div><span lang="en">The moon stays whole.</span><span lang="zh-CN">月自圆满</span></div>
-  </div>
-  <div class="passage" inert>
-   <a class="passage-link" href="#experience">
-    <span class="passage-label"><span lang="en">Experience</span><span lang="zh-CN">学术经历</span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M6 19h13V6"/></svg></span>
-    <span class="passage-text"></span>
-   </a>
-   <div class="xp-scale">
-    <div class="xp-rail">
-     <div class="xp-hairline" aria-hidden="true"><div></div><i></i></div>
-    </div>
-   </div>
-  </div>
-  <div class="scroll-mark" aria-hidden="true"><span class="trail"></span><span lang="en">Scroll through my experience</span><span lang="zh-CN">下滑浏览经历</span></div>
-  <div class="wrap">
-   <div class="intro">
-    <button type="button" class="portrait" data-figure="portrait" aria-label="View portrait · 王新元"><img src="assets/home/portrait.webp" width="124" height="124" alt="Xinyuan Wang 王新元"></button>
-    <h1>Xinyuan Wang</h1>
-    <div class="role"><span><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg> <span lang="en">PhD Student at <a href="https://cs.fudan.edu.cn/" target="_blank" rel="noopener noreferrer">Fudan University</a></span><span lang="zh-CN"><a href="https://cs.fudan.edu.cn/" target="_blank" rel="noopener noreferrer">复旦大学</a>计算机科学博士生</span></span><i></i><span class="local"><svg class="icon" aria-hidden="true"><use href="#i-location"/></svg> <span lang="en">Shanghai, China</span><span lang="zh-CN">中国 · 上海</span></span></div>
-    <p class="bio"><span lang="en">I study multimodal large language models, with a focus on post-training and AI safety. My advisor is Prof.&nbsp;<a href="https://scholar.google.com/citations?user=Pq4Yp_kAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Xipeng Qiu</a>.</span><span lang="zh-CN">我叫王新元，师从<a href="https://scholar.google.com/citations?user=Pq4Yp_kAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">邱锡鹏</a>教授。我的研究方向是多模态大语言模型，重点关注模型后训练和人工智能安全。</span></p>
-    <div class="socials">
-     <a class="btn primary" title="Email · 邮件" href="mailto:buaa42wxy@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> <span lang="en">Email</span><span lang="zh-CN">邮件</span></a>
-     <a class="btn scholar" title="Google Scholar" href="https://scholar.google.com/citations?user=jQSagnIAAAAJ" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-scholar"/></svg> Google Scholar</a>
-     <a class="btn git" aria-label="GitHub" title="GitHub" href="https://github.com/dirtycomputer" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a>
-     <a class="btn round" href="https://twitter.com/buaa42wxy" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" title="X (Twitter)"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></a>
-     <a class="btn round" href="https://www.linkedin.com/in/xinyuan-wang-b3419a288" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
-     <a class="btn round" href="https://space.bilibili.com/382437782" target="_blank" rel="noopener noreferrer" aria-label="Bilibili · Mr-新元" title="Bilibili · Mr-新元"><svg class="icon" aria-hidden="true"><use href="#i-bilibili"/></svg></a>
-     <a class="btn round" href="https://www.xiaohongshu.com/user/profile/60f6f400000000000101d7d2" target="_blank" rel="noopener noreferrer" aria-label="小红书 · Xiaohongshu" title="小红书 · Xiaohongshu"><svg class="icon xiaohongshu" aria-hidden="true"><use href="#i-xiaohongshu"/></svg></a>
-    </div>
-   </div>
-  </div>
-  <div class="sky-buttons">
+ <section id="about-me">
+  <div class="sky">
+   <canvas id="field" aria-hidden="true"></canvas>
+   <canvas id="orbit" aria-hidden="true"></canvas>
+   <div class="divider" id="west" role="slider" aria-label="Left panel width" tabindex="0" aria-valuemin="12" aria-valuemax="32" aria-valuenow="22"></div>
+   <div class="divider" id="east" role="slider" aria-label="Right panel width" tabindex="0" aria-valuemin="12" aria-valuemax="32" aria-valuenow="22"></div>
+   <div class="sky-buttons">
    <button type="button" id="sky-time" aria-pressed="false" aria-label="Pause motion">
     <svg class="pause-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 5v10M13 5v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
     <svg class="play-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m6 4 10 6-10 6Z" fill="currentColor"/></svg>
@@ -150,8 +100,50 @@ try {
    <button type="button" id="lunar-open" aria-haspopup="dialog" aria-controls="lunar"><canvas id="lunar-mini" width="64" height="64" aria-hidden="true"></canvas><span lang="en">Moon phase</span><span lang="zh-CN">月相</span> <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button>
   </div>
   </div>
+  <div class="wrap framed intro">
+   <div class="identity">
+    <div class="profile">
+     <button type="button" class="portrait" data-figure="portrait" aria-label="View portrait · 王新元"><img src="assets/home/portrait.webp" width="124" height="124" alt="Xinyuan Wang 王新元"></button>
+     <div class="role">
+      <div><span lang="en">PhD student at <a href="https://cs.fudan.edu.cn/" target="_blank" rel="noopener noreferrer">Fudan University</a></span><span lang="zh-CN"><a href="https://cs.fudan.edu.cn/" target="_blank" rel="noopener noreferrer">复旦大学</a>计算机科学博士生</span></div>
+      <div class="local"><span lang="en">Shanghai, China</span><span lang="zh-CN">中国 · 上海</span></div>
+     </div>
+    </div>
+    <h1><span lang="en">Xinyuan Wang</span><span lang="zh-CN">王新元</span></h1>
+    <div class="socials">
+     <a class="btn primary" title="Email · 邮件" href="mailto:buaa42wxy@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> <span lang="en">Email</span><span lang="zh-CN">邮件</span></a>
+     <a class="btn scholar" title="Google Scholar" href="https://scholar.google.com/citations?user=jQSagnIAAAAJ" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-scholar"/></svg> Google Scholar</a>
+     <a class="btn git" aria-label="GitHub" title="GitHub" href="https://github.com/dirtycomputer" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a>
+     <a class="btn round" href="https://twitter.com/buaa42wxy" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" title="X (Twitter)"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></a>
+     <a class="btn round" href="https://www.linkedin.com/in/xinyuan-wang-b3419a288" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+     <a class="btn round" href="https://space.bilibili.com/382437782" target="_blank" rel="noopener noreferrer" aria-label="Bilibili · Mr-新元" title="Bilibili · Mr-新元"><svg class="icon" aria-hidden="true"><use href="#i-bilibili"/></svg></a>
+     <a class="btn round" href="https://www.xiaohongshu.com/user/profile/60f6f400000000000101d7d2" target="_blank" rel="noopener noreferrer" aria-label="小红书 · Xiaohongshu" title="小红书 · Xiaohongshu"><svg class="icon xiaohongshu" aria-hidden="true"><use href="#i-xiaohongshu"/></svg></a></div>
+   </div>
+   <div class="research">
+    <p class="bio"><span lang="en">I study multimodal large language models, with a focus on post-training and AI safety. My advisor is Prof.&nbsp;<a href="https://scholar.google.com/citations?user=Pq4Yp_kAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Xipeng Qiu</a>.</span><span lang="zh-CN">我叫王新元，师从<a href="https://scholar.google.com/citations?user=Pq4Yp_kAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">邱锡鹏</a>教授。我的研究方向是多模态大语言模型，重点关注模型后训练和人工智能安全。</span></p>
+    <div class="pathways">
+     <a class="btn primary" href="#publications"><span lang="en">View publications</span><span lang="zh-CN">查看论文</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+     <button class="btn watch" title="27 s" type="button" aria-haspopup="dialog" aria-controls="film"><svg class="icon" aria-hidden="true"><use href="#play"/></svg><span lang="en">Research film</span><span lang="zh-CN">研究短片</span></button>
+    </div>
+   </div>
+  </div>
+  <div id="index" class="wrap framed overview">
+   <a href="#news"><span class="num">01</span>
+    <img width="230" height="142" alt="" src="assets/home/signal.svg">
+    <span class="index-link"><span lang="en">News</span><span lang="zh-CN">近期动态</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
+   </a>
+   <a href="#publications"><span class="num">02</span>
+    <img width="230" height="142" alt="" src="assets/home/layers.svg">
+    <span class="index-link"><span lang="en">Publications</span><span lang="zh-CN">学术论文</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
+   </a>
+   <a href="#experience"><span class="num">03</span>
+    <img width="230" height="142" alt="" src="assets/home/steps.svg">
+    <span class="index-link"><span lang="en">Experience</span><span lang="zh-CN">学术经历</span><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
+   </a>
+  </div>
  </section>
- <section id="news" class="wrap section">
+ <section id="news" class="wrap framed section">
+  <a class="return" href="#index"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg><span class="num">01</span> / <span lang="en">Index</span><span lang="zh-CN">目录</span></a>
   <div class="section-head">
    <h2><span lang="en">News</span><span lang="zh-CN">近期动态</span></h2>
    <button class="disclose" id="expand-news" aria-controls="news-list" aria-expanded="false"><span class="closed"><span lang="en">View all news</span><span lang="zh-CN">全部动态</span></span><span class="opened"><span lang="en">Show less</span><span lang="zh-CN">收起动态</span></span><svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></button>
@@ -175,7 +167,8 @@ try {
 <li><time datetime="2023-10"><span lang="en">Oct 2023</span><span lang="zh-CN">2023 年 10 月</span></time><div><span lang="en">Fseg received support from the <a href="https://en.most.gov.cn/programmes1/200610/t20061009_36224.htm" target="_blank" rel="noopener noreferrer" >National Key R&D Program of China</a>.</span><span lang="zh-CN">Fseg 获得<a href="https://en.most.gov.cn/programmes1/200610/t20061009_36224.htm" target="_blank" rel="noopener noreferrer" >国家重点研发计划</a>支持。</span></div></li>
 </ol>
  </section>
- <section id="publications" class="wrap section">
+ <section id="publications" class="wrap framed section">
+  <a class="return" href="#index"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg><span class="num">02</span> / <span lang="en">Index</span><span lang="zh-CN">目录</span></a>
   <div class="section-head">
    <h2><span lang="en">Publications</span><span lang="zh-CN">学术论文</span></h2>
    <a class="citations" href="https://scholar.google.com/citations?user=jQSagnIAAAAJ" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-scholar"/></svg> <span id="citations">590</span> <span lang="en">citations</span><span lang="zh-CN">次引用</span></a>
@@ -255,8 +248,9 @@ try {
   <div class="show-all"><button type="button" id="expand-papers" class="btn disclose" aria-expanded="false" aria-controls="papers"><span class="closed"><span lang="en">View all publications</span><span lang="zh-CN">查看全部论文</span></span><span class="opened"><span lang="en">Show less</span><span lang="zh-CN">收起论文</span></span> <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></button></div>
   <span class="sr-only" role="status" id="result-status"></span>
  </section>
- <section class="wrap section" id="experience">
+ <section class="wrap framed section" id="experience">
   <span id="education" class="xp-anchor"></span><span id="internships" class="xp-anchor"></span>
+  <a class="return" href="#index"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg><span class="num">03</span> / <span lang="en">Index</span><span lang="zh-CN">目录</span></a>
   <div class="section-head">
    <h2><span lang="en">Experience</span><span lang="zh-CN">学术经历</span></h2>
    <div class="xp-choices" role="group" aria-label="Experience · 经历">
@@ -301,84 +295,72 @@ try {
     <div class="date"><span lang="en">Sep 2018 – Jun 2022</span><span lang="zh-CN">2018 年 9 月 – 2022 年 6 月</span></div>
     <h3><span lang="en">Northeastern University</span><span lang="zh-CN">东北大学</span></h3>
     <p><span lang="en">B.Eng., School of Computer Science and Engineering, Shenyang, China. Advised by <a href="https://scholar.google.com/citations?user=0OfgZSsAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">Peng Cao</a>.</span><span lang="zh-CN">计算机科学与工程学院，工学学士。导师 <a href="https://scholar.google.com/citations?user=0OfgZSsAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">Peng Cao</a>。中国沈阳。</span></p>
-    <template><span class="station-name"><span lang="en">Northeastern University</span><span lang="zh-CN">东北大学</span></span><span class="station-role"><span lang="en">B.Eng.</span><span lang="zh-CN">工学学士</span></span></template>
    </li>
    <li class="milestone" id="xp-optimization" data-start="2019-03" data-group="internships">
     <span class="waypoint" aria-hidden="true"></span>
     <div class="date"><span lang="en">Mar 2019 – Jun 2021</span><span lang="zh-CN">2019 年 3 月 – 2021 年 6 月</span></div>
     <h3><span lang="en">Multi-objective Optimization</span><span lang="zh-CN">多目标优化与路径规划</span></h3>
     <p><span lang="en">Research intern at Northeastern University, studying path planning under the guidance of <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=cFAcguwAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer">Qidong Zhao</a>, <a href="https://scholar.google.com/citations?user=tEyLvJQAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">Zhuoran Liu</a>, <a href="https://dblp.org/pid/70/1079-1.html" target="_blank" rel="noopener noreferrer">Changsheng Zhang</a> and <a href="https://dblp.org/pid/13/5236-1.html" target="_blank" rel="noopener noreferrer">Bin Zhang</a>.</span><span lang="zh-CN">东北大学，科研实习生。导师为 <a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=cFAcguwAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer">Qidong Zhao</a>、<a href="https://scholar.google.com/citations?user=tEyLvJQAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">Zhuoran Liu</a>、<a href="https://dblp.org/pid/70/1079-1.html" target="_blank" rel="noopener noreferrer">Changsheng Zhang</a> 和 <a href="https://dblp.org/pid/13/5236-1.html" target="_blank" rel="noopener noreferrer">Bin Zhang</a>。</span></p>
-    <template><span class="station-name"><span lang="en">Multi-objective Optimization</span><span lang="zh-CN">多目标优化与路径规划</span></span><span class="station-role"><span lang="en">Research intern at Northeastern University</span><span lang="zh-CN">东北大学 · 科研实习生</span></span></template>
    </li>
    <li class="milestone" id="xp-imaging" data-start="2021-06" data-group="internships">
     <span class="waypoint" aria-hidden="true"></span>
     <div class="date"><span lang="en">Jun 2021 – Jun 2022</span><span lang="zh-CN">2021 年 6 月 – 2022 年 6 月</span></div>
     <h3><span lang="en">Medical Image Segmentation</span><span lang="zh-CN">医学图像分割</span></h3>
     <p><span lang="en">Research intern at the Key Laboratory of Intelligent Computing in Medical Image, Ministry of Education, Northeastern University, Shenyang, China. Studied medical image segmentation under the guidance of <a href="https://scholar.google.com/citations?user=0OfgZSsAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">Peng Cao</a>.</span><span lang="zh-CN">东北大学医学影像计算教育部重点实验室，科研实习生。跟随 <a href="https://scholar.google.com/citations?user=0OfgZSsAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">Peng Cao</a> 研究医学图像分割。中国沈阳。</span></p>
-    <template><span class="station-name"><span lang="en">Medical Image Segmentation</span><span lang="zh-CN">医学图像分割</span></span><span class="station-role"><span lang="en">Research intern at Northeastern University</span><span lang="zh-CN">东北大学 · 科研实习生</span></span></template>
    </li>
    <li class="milestone" id="xp-gears" data-start="2022-01" data-group="internships">
     <span class="waypoint" aria-hidden="true"></span>
     <div class="date"><span lang="en">Jan 2022 – Feb 2022</span><span lang="zh-CN">2022 年 1 月 – 2022 年 2 月</span></div>
     <h3><span lang="en">NC State University</span><span lang="zh-CN">北卡罗来纳州立大学</span></h3>
     <p><span lang="en">Studied airplane detection and classification in the GEARS program in the United States, supervised by <a href="https://math.sciences.ncsu.edu/people/tran/" target="_blank" rel="noopener noreferrer">Hien Tran</a>.</span><span lang="zh-CN">参加美国北卡罗来纳州立大学 GEARS 项目，研究飞机检测与分类。导师 <a href="https://math.sciences.ncsu.edu/people/tran/" target="_blank" rel="noopener noreferrer">Hien Tran</a>。</span></p>
-    <template><span class="station-name"><span lang="en">NC State University</span><span lang="zh-CN">北卡罗来纳州立大学</span></span><span class="station-role"><span lang="en">GEARS program participant</span><span lang="zh-CN">GEARS 项目成员</span></span></template>
    </li>
    <li class="milestone" id="xp-beihang" data-start="2022-09" data-group="education">
     <span class="waypoint" aria-hidden="true"></span>
     <div class="date"><span lang="en">Sep 2022 – Jun 2025</span><span lang="zh-CN">2022 年 9 月 – 2025 年 6 月</span></div>
     <h3><span lang="en">Beihang University</span><span lang="zh-CN">北京航空航天大学</span></h3>
     <p><span lang="en">M.Eng., <a href="https://iai.buaa.edu.cn/" target="_blank" rel="noopener noreferrer">Institute of Artificial Intelligence</a>, Beijing, China. Advised by <a href="https://scholar.google.com/citations?user=7i1dqbEAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Chengwei Pan</a>.</span><span lang="zh-CN"><a href="https://iai.buaa.edu.cn/" target="_blank" rel="noopener noreferrer">人工智能研究院</a>，工学硕士。导师 <a href="https://scholar.google.com/citations?user=7i1dqbEAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Chengwei Pan</a>。中国北京。</span></p>
-    <template><span class="station-name"><span lang="en">Beihang University</span><span lang="zh-CN">北京航空航天大学</span></span><span class="station-role"><span lang="en">Master of Engineering</span><span lang="zh-CN">工学硕士</span></span></template>
    </li>
    <li class="milestone" id="xp-semantics" data-start="2022-09" data-group="internships">
     <span class="waypoint" aria-hidden="true"></span>
     <div class="date"><span lang="en">Sep 2022 – Feb 2023</span><span lang="zh-CN">2022 年 9 月 – 2023 年 2 月</span></div>
     <h3><span lang="en">Key Laboratory of Mathematics, Informatics and Behavioral Semantics</span><span lang="zh-CN">数学、信息与行为语义学重点实验室</span></h3>
     <p><span lang="en">Ministry of Education, Beijing, China.</span><span lang="zh-CN">教育部重点实验室，中国北京。</span></p>
-    <template><span class="station-name"><span lang="en">Behavioral Semantics Lab</span><span lang="zh-CN">行为语义学重点实验室</span></span><span class="station-role"><span lang="en">Ministry of Education, Beijing</span><span lang="zh-CN">教育部重点实验室，北京</span></span></template>
    </li>
    <li class="milestone" id="xp-baai" data-start="2023-02" data-group="internships">
     <span class="waypoint" aria-hidden="true"></span>
     <div class="date"><span lang="en">Feb 2023 – Aug 2023</span><span lang="zh-CN">2023 年 2 月 – 2023 年 8 月</span></div>
     <h3><span lang="en"><a href="https://www.baai.ac.cn/" target="_blank" rel="noopener noreferrer">Beijing Academy of Artificial Intelligence</a> (BAAI)</span><span lang="zh-CN"><a href="https://www.baai.ac.cn/" target="_blank" rel="noopener noreferrer">北京智源人工智能研究院</a></span></h3>
     <p><span lang="en">Research intern in the Cognitive Large-Scale Model Group, mentored by <a href="https://scholar.google.com/citations?user=3mqJwa8AAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">Xin Jiang</a> and <a href="https://www.wangyequan.com/" target="_blank" rel="noopener noreferrer">Yequan Wang</a>.</span><span lang="zh-CN">认知大模型团队，科研实习生。导师 <a href="https://scholar.google.com/citations?user=3mqJwa8AAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener noreferrer">Xin Jiang</a> 和 <a href="https://www.wangyequan.com/" target="_blank" rel="noopener noreferrer">Yequan Wang</a>。</span></p>
-    <template><span class="station-name"><span lang="en">BAAI</span><span lang="zh-CN">北京智源人工智能研究院</span></span><span class="station-role"><span lang="en">Research intern in large models</span><span lang="zh-CN">认知大模型团队科研实习生</span></span></template>
    </li>
    <li class="milestone" id="xp-tsinghua" data-start="2024-04" data-group="internships">
     <span class="waypoint" aria-hidden="true"></span>
     <div class="date"><span lang="en">Apr 2024 – Present</span><span lang="zh-CN">2024 年 4 月 – 至今</span></div>
     <h3><span lang="en"><a href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer">Tsinghua University</a></span><span lang="zh-CN"><a href="https://www.tsinghua.edu.cn/" target="_blank" rel="noopener noreferrer">清华大学</a></span></h3>
     <p><span lang="en">Research intern in Prof. <a href="https://coai.cs.tsinghua.edu.cn/hml" target="_blank" rel="noopener noreferrer">Minlie Huang</a>’s group, studying the safety of multimodal large language models.</span><span lang="zh-CN"><a href="https://coai.cs.tsinghua.edu.cn/hml" target="_blank" rel="noopener noreferrer">黄民烈</a>教授课题组，科研实习生，研究多模态大语言模型安全。</span></p>
-    <template><span class="station-name"><span lang="en">Tsinghua University</span><span lang="zh-CN">清华大学</span></span><span class="station-role"><span lang="en">Multimodal AI safety research intern</span><span lang="zh-CN">多模态大模型安全科研实习生</span></span></template>
    </li>
    <li class="milestone" id="xp-shlab" data-start="2025-01" data-group="internships">
     <span class="waypoint" aria-hidden="true"></span>
     <div class="date"><span lang="en">Jan 2025 – Jun 2025</span><span lang="zh-CN">2025 年 1 月 – 2025 年 6 月</span></div>
     <h3><span lang="en"><a href="https://www.shlab.org.cn/" target="_blank" rel="noopener noreferrer">Shanghai AI Laboratory</a></span><span lang="zh-CN"><a href="https://www.shlab.org.cn/" target="_blank" rel="noopener noreferrer">上海人工智能实验室</a></span></h3>
     <p><span lang="en">Research intern at the Center for Safe &amp; Trustworthy AI, Shanghai, China. Advised by <a href="https://causallu.com/bio/" target="_blank" rel="noopener noreferrer">Chaochao Lu</a>.</span><span lang="zh-CN">安全可信人工智能中心，科研实习生。导师 <a href="https://causallu.com/bio/" target="_blank" rel="noopener noreferrer">Chaochao Lu</a>。中国上海。</span></p>
-    <template><span class="station-name"><span lang="en">Shanghai AI Laboratory</span><span lang="zh-CN">上海人工智能实验室</span></span><span class="station-role"><span lang="en">AI safety research intern</span><span lang="zh-CN">安全可信人工智能中心科研实习生</span></span></template>
    </li>
    <li class="milestone" id="xp-fudan" data-start="2025-09" data-group="education">
     <span class="waypoint" aria-hidden="true"></span>
     <div class="date"><span lang="en">Sep 2025 – Present</span><span lang="zh-CN">2025 年 9 月 – 至今</span></div>
     <h3><span lang="en">Fudan University</span><span lang="zh-CN">复旦大学</span></h3>
     <p><span lang="en">PhD student at the <a href="https://cs.fudan.edu.cn/" target="_blank" rel="noopener noreferrer">College of Computer Science and Artificial Intelligence</a>, Shanghai, China. Advised by Prof. <a href="https://scholar.google.com/citations?user=Pq4Yp_kAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Xipeng Qiu</a>.</span><span lang="zh-CN"><a href="https://cs.fudan.edu.cn/" target="_blank" rel="noopener noreferrer">计算与智能创新学院</a>，博士研究生。导师 <a href="https://scholar.google.com/citations?user=Pq4Yp_kAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">邱锡鹏</a>教授。中国上海。</span></p>
-    <template><span class="station-name"><span lang="en">Fudan University</span><span lang="zh-CN">复旦大学</span></span><span class="station-role"><span lang="en">PhD student</span><span lang="zh-CN">博士研究生</span></span></template>
    </li>
    <li class="milestone" id="xp-sii" data-start="2026-03" data-group="internships">
     <span class="waypoint" aria-hidden="true"></span>
     <div class="date"><span lang="en">Mar 2026 – Nov 2026</span><span lang="zh-CN">2026 年 3 月 – 2026 年 11 月</span></div>
     <h3><span lang="en"><a href="https://www.sii.edu.cn/" target="_blank" rel="noopener noreferrer">Shanghai Innovation Institute</a></span><span lang="zh-CN"><a href="https://www.sii.edu.cn/" target="_blank" rel="noopener noreferrer">上海创智学院</a></span></h3>
     <p><span lang="en">Visiting student working on agentic system development and LLM post-training in Shanghai, China.</span><span lang="zh-CN">访问学生，研究智能体系统开发与大语言模型后训练。中国上海。</span></p>
-    <template><span class="station-name"><span lang="en">Shanghai Innovation Institute</span><span lang="zh-CN">上海创智学院</span></span><span class="station-role"><span lang="en">Visiting student</span><span lang="zh-CN">访问学生</span></span></template>
    </li>
    <li class="milestone" id="xp-bytedance" data-start="2026-11" data-group="internships">
     <span class="waypoint" aria-hidden="true"></span>
     <div class="date"><span lang="en">Nov 2026 – Present</span><span lang="zh-CN">2026 年 11 月 – 至今</span></div>
     <h3><span lang="en"><a href="https://shop.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok Shop</a> · <a href="https://www.bytedance.com/" target="_blank" rel="noopener noreferrer">ByteDance</a></span><span lang="zh-CN"><a href="https://www.bytedance.com/" target="_blank" rel="noopener noreferrer">字节跳动</a> · <a href="https://shop.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok Shop</a></span></h3>
     <p><span lang="en">Agentic LLM algorithms intern working on recursive self-improvement (RSI) in Shanghai, China.</span><span lang="zh-CN">智能体大模型算法实习生，研究递归自我改进（RSI）。中国上海。</span></p>
-    <template><span class="station-name"><span lang="en">TikTok Shop</span><span lang="zh-CN">字节跳动 · TikTok Shop</span></span><span class="station-role"><span lang="en">Agentic LLM algorithms intern</span><span lang="zh-CN">智能体大模型算法实习生</span></span></template>
    </li>
     </ol>
    </div>
@@ -391,8 +373,8 @@ try {
 <details class="panel" id="assistants"><summary><span lang="en">Undergraduate research assistants</span><span lang="zh-CN">本科生科研助理</span><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><ul class="people"><li><b>Zihao Fu</b><span>Beihang University → Tsinghua University</span></li><li><b>Haoyu Hu</b><span>Beihang University → Institute of Automation, Chinese Academy of Sciences</span></li><li><b>Jiaze Song</b><span>Beihang University → Peking University</span></li><li><b>Yuhan Duan</b><span>Beihang University → Beihang University</span></li><li><b>Jiawen Xi</b><span>Beihang University → Beihang University</span></li><li><b>Xijie Huang</b><span>Beihang University → The Chinese University of Hong Kong</span></li><li><b>Yuhe Liu</b><span>Beihang University → Tsinghua University</span></li><li><b>Chenxiao Yue</b><span>Beihang University → Tsinghua University</span></li></ul></details>
 
  </section>
- <section class="contact" id="contact">
-  <div class="wrap">
+ <section class="wrap framed contact" id="contact">
+  <div class="contact-content">
    <h2><span lang="en">Contact</span><span lang="zh-CN">联系我</span></h2>
    <p><span lang="en">I also work on computer vision and have collaborated with researchers at Tsinghua, EPFL, Peking University, NUS, NTU, and HKU.</span><span lang="zh-CN">我也从事计算机视觉研究，曾与清华大学、洛桑联邦理工学院、北京大学、新加坡国立大学、南洋理工大学和香港大学的研究者合作。</span></p>
    <p><span lang="en">I welcome research collaborations. If you’re a student interested in working with me, please send your CV or a link to your homepage.</span><span lang="zh-CN">欢迎交流与合作。如果你是有意一起开展研究的同学，请把简历或个人主页链接发给我。</span></p>
@@ -412,6 +394,14 @@ try {
   </div>
  </section>
 </main>
+<dialog id="film" aria-labelledby="film-title">
+ <div class="viewer-head">
+  <strong id="film-title"><span lang="en">Research film</span><span lang="zh-CN">研究短片</span> · Xinyuan Wang</strong>
+  <button class="finish close" type="button" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+ </div>
+ <video controls playsinline preload="none" aria-describedby="synopsis"><track kind="subtitles" srclang="zh-CN" label="中文" src="assets/home/research.zh.vtt"></video>
+ <div class="sr-only" id="synopsis"><span lang="en">A visual introduction to Xinyuan Wang’s research in language model post-training, AI safety, and computer vision.</span><span lang="zh-CN">王新元的研究短片，介绍语言模型后训练、人工智能安全和计算机视觉领域的工作。</span></div>
+</dialog>
 <dialog id="viewer" aria-labelledby="caption">
  <div class="viewer-inner">
   <div class="viewer-head"><strong id="caption"></strong><button class="close" type="button" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>

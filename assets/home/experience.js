@@ -1,5 +1,5 @@
-// The opening animation and the detailed timeline share the same ordered records.
-const experienceTimeline = (() => {
+// Sync the orbital calendar with the visible entries.
+;(()=> {
  const root = document.getElementById('experience')
  const list = root.querySelector('.xp-list')
  const entries = Array.from(list.children)
@@ -13,90 +13,19 @@ const experienceTimeline = (() => {
  const orbit = clock.querySelector('.dial-progress')
  const needle = clock.querySelector('.dial-needle')
  const motion = matchMedia('(prefers-reduced-motion: reduce)')
- const passage = document.querySelector('.passage')
- const story = passage.querySelector('.passage-text')
- const title = passage.querySelector('.passage-link')
- const ruler = passage.querySelector('.xp-rail')
- const beam = ruler.querySelector('.xp-hairline')
-
  const topbar = document.querySelector('.topbar')
  const number = n => String(n).padStart(2,'0')
- const clamp = n => Math.max(0,Math.min(n,1))
- const ease = n => { const u=clamp(n);return u*u*(3-2*u) }
  const cnMode = () => document.documentElement.lang === 'zh-CN'
  function focalLine(){
   const h=topbar.offsetHeight
   return h+(window.innerWidth<=760 ? Math.max(110,(innerHeight-h)*.30) : Math.min(206,(innerHeight-h)*.36))
  }
- const dots=[], slides=[]
- let lastStop=-1, selected=-1, records=entries, frame, currentGroup, onScreen=true
- let prevYear=''
- entries.forEach((row,i)=>{
-  const fragment=row.querySelector('template').content
-  const frame=document.createElement('span')
-  frame.className='passage-slide'
-  frame.append(fragment.cloneNode(true))
-  const dates=row.querySelector('.date').cloneNode(true)
-  dates.className='passage-dates'
-  frame.append(dates)
-  story.append(frame)
-  slides.push(frame)
-  const dot=document.createElement('a')
-  dot.href='#'+row.id
-  dot.className='station'
-  const label=document.createElement('span')
-  const stamp=row.dataset.start.slice(0,4)
-  if(stamp!==prevYear){
-   label.textContent=stamp
-   dot.classList.add('labeled')
-   prevYear=stamp
-  }
-  dot.append(label)
-  ruler.append(dot)
-  dots.push(dot)
- })
+ let selected=-1, records=entries, frame, currentGroup, onScreen=true
  function localize(){
-  const sel=cnMode()?'[lang="zh-CN"]':'[lang="en"]'
-  dots.forEach((dot,i)=>{
-   const text=Array.from(slides[i].querySelectorAll(sel), el=>el.textContent).join(' · ')
-   dot.title=text
-   dot.setAttribute('aria-label',text)
-  })
   previous.setAttribute('aria-label',cnMode()?'上一段经历':'Previous experience')
   next.setAttribute('aria-label',cnMode()?'下一段经历':'Next experience')
   selected=-1
   requestPaint()
- }
- function flight(p){
-  const alpha=ease((p-.195)/.092)*(1-ease((p-1.06)/.23))
-  passage.style.opacity=alpha
-  passage.style.visibility=alpha>0?'visible':'hidden'
-  if(passage.inert !== (alpha<.3))passage.inert=alpha<.3
-  if(alpha===0)return
-  const pos=clamp((p-.276)/.721)*(entries.length-1)
-  const i=Math.round(pos)
-  // The tracer slows at each milestone and moves faster between milestones.
-  const floor=Math.floor(pos)
-  const progress=(floor+ease((pos-floor-.10)/.80))/(entries.length-1)
-  beam.firstElementChild.style.transform='scaleX('+progress+')'
-  beam.lastElementChild.style.left=(100*progress)+'%'
-  if(i!==lastStop){
-   if(lastStop>=0){
-    dots[lastStop].removeAttribute('aria-current')
-    slides[lastStop].classList.remove('is-here')
-   }
-   dots[i].setAttribute('aria-current','step')
-   slides[i].classList.add('is-here')
-   title.href=dots[i].getAttribute('href')
-   dots.forEach((dot,j)=>dot.classList.toggle('passed',j<i))
-   const y=entries[i].dataset.start.slice(0,4)
-   dots.forEach(dot=>dot.classList.toggle('year-now',dot.textContent===y))
-   if(lastStop>=0 && story.animate && !motion.matches){
-    story.getAnimations().forEach(animation=>animation.cancel())
-    story.animate([{opacity:.42,transform:'translateY('+(i>lastStop?9:-9)+'px)'},{opacity:1,transform:'none'}],{duration:210,easing:'cubic-bezier(.2,.7,.25,1)'})
-   }
-   lastStop=i
-  }
  }
  function paint(){
   frame=0
@@ -199,5 +128,5 @@ const experienceTimeline = (() => {
  followHash()
  localize()
  root.classList.add('sync')
- return { flight }
+
 })()
