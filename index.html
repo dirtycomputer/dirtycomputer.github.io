@@ -31,7 +31,7 @@ try {
  if(localStorage.getItem('xw-lang')==='zh-CN') document.documentElement.lang='zh-CN';
 } catch {}
 </script>
-<link rel="stylesheet" href="assets/home/main.css?v=8">
+<link rel="stylesheet" href="assets/home/main.css?v=9">
 <script src="assets/home/main.js?v=3" defer></script>
 <script src="assets/home/lunar.js" defer></script>
 <script src="assets/home/experience.js?v=2" defer></script>
@@ -51,6 +51,8 @@ try {
 <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7A11.55 11.55 0 0 0 8.35 23.2c.58.11.8-.25.8-.55v-2.16c-3.22.7-3.9-1.35-3.9-1.35-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.04 1.77 2.71 1.26 3.38.96.1-.75.41-1.26.74-1.55-2.57-.3-5.26-1.28-5.26-5.71 0-1.26.44-2.3 1.19-3.1-.12-.3-.52-1.48.11-3.05 0 0 .97-.32 3.18 1.18A11.1 11.1 0 0 1 12 6.27c.98 0 1.95.13 2.88.39 2.2-1.5 3.17-1.18 3.17-1.18.63 1.57.24 2.75.12 3.05.74.8 1.18 1.84 1.18 3.1 0 4.44-2.71 5.41-5.29 5.7.42.36.79 1.06.79 2.14v3.18c0 .3.21.67.8.55A11.55 11.55 0 0 0 12 .7Z"/></symbol>
 <symbol id="i-x" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M2 2h6.36l5.06 6.78L19.36 2h2.28l-7.16 8.16L22.36 22h-6.21l-5.74-8.11L3.32 22H1.09l8.25-9.49L2 2Zm3.19 1.61 11.8 16.76h2.29L7.53 3.61Z"/></symbol>
 <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M4 1.5h16A2.5 2.5 0 0 1 22.5 4v16a2.5 2.5 0 0 1-2.5 2.5H4A2.5 2.5 0 0 1 1.5 20V4A2.5 2.5 0 0 1 4 1.5ZM5 9.5h3V19H5ZM6.5 4.6a1.73 1.73 0 1 0 0 3.46 1.73 1.73 0 1 0 0-3.46ZM10 9.5V19h3v-4.8c0-2.8 3.4-3 3.4-.1V19h3v-5.9c0-4.65-5.1-4.6-6.47-2.3V9.5Z"/></symbol>
+<symbol id="i-bilibili" viewBox="0 0 24 24"><g stroke-width="2.6"><rect x="1.6" y="6.5" width="20.8" height="14.8" rx="3.6"/><path d="m6.5 2.5 4 4m7-4-4 4M8 12v3m8-3v3"/></g></symbol>
+<symbol id="i-xiaohongshu" viewBox="0 0 36 14"><g stroke-width="2" stroke-linecap="butt"><path d="M2.8 4Q2.6 9 1 11M6 1v10.2q0 1-1 1H3.7M9.2 4q.2 5 1.8 7M15.8 1l-3 5h3.4l-3.1 4 3.5-.7M12.4 12.6l4.2-.9M17.4 2.8h6M20.4 3v8.8M16.9 11.8h7.2M25 3.4h5.3q1.4 0 1.4 1.4V7M24.4 7h9q1.4 0 1.4 1.4v2.4q0 1.3-1.4 1.3h-1.6M27.7 1v12"/></g><circle cx="34.4" cy="3.5" r="1.2" fill="currentColor" stroke="none"/></symbol>
 <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16m-8-8v16"/></symbol>
 <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15.5 15.5 21 21M7 10h6M10 7v6"/></symbol>
 <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="M15.5 15.5 21 21"/></symbol>
@@ -130,11 +132,13 @@ try {
     <div class="role"><span><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg> <span lang="en">PhD Student at <a href="https://cs.fudan.edu.cn/" target="_blank" rel="noopener noreferrer">Fudan University</a></span><span lang="zh-CN"><a href="https://cs.fudan.edu.cn/" target="_blank" rel="noopener noreferrer">复旦大学</a>计算机科学博士生</span></span><i></i><span class="local"><svg class="icon" aria-hidden="true"><use href="#i-location"/></svg> <span lang="en">Shanghai, China</span><span lang="zh-CN">中国 · 上海</span></span></div>
     <p class="bio"><span lang="en">I study multimodal large language models, with a focus on post-training and AI safety. My advisor is Prof.&nbsp;<a href="https://scholar.google.com/citations?user=Pq4Yp_kAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Xipeng Qiu</a>.</span><span lang="zh-CN">我叫王新元，师从<a href="https://scholar.google.com/citations?user=Pq4Yp_kAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">邱锡鹏</a>教授。我的研究方向是多模态大语言模型，重点关注模型后训练和人工智能安全。</span></p>
     <div class="socials">
-     <a class="btn primary" href="mailto:buaa42wxy@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> <span lang="en">Email</span><span lang="zh-CN">邮件</span></a>
-     <a class="btn scholar" href="https://scholar.google.com/citations?user=jQSagnIAAAAJ" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-scholar"/></svg> Google Scholar</a>
+     <a class="btn primary" title="Email · 邮件" href="mailto:buaa42wxy@gmail.com"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg> <span lang="en">Email</span><span lang="zh-CN">邮件</span></a>
+     <a class="btn scholar" title="Google Scholar" href="https://scholar.google.com/citations?user=jQSagnIAAAAJ" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-scholar"/></svg> Google Scholar</a>
      <a class="btn git" aria-label="GitHub" title="GitHub" href="https://github.com/dirtycomputer" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> GitHub</a>
      <a class="btn round" href="https://twitter.com/buaa42wxy" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" title="X (Twitter)"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></a>
      <a class="btn round" href="https://www.linkedin.com/in/xinyuan-wang-b3419a288" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+     <a class="btn round" href="https://space.bilibili.com/382437782" target="_blank" rel="noopener noreferrer" aria-label="Bilibili · Mr-新元" title="Bilibili · Mr-新元"><svg class="icon" aria-hidden="true"><use href="#i-bilibili"/></svg></a>
+     <a class="btn round" href="https://www.xiaohongshu.com/user/profile/60f6f400000000000101d7d2" target="_blank" rel="noopener noreferrer" aria-label="小红书 · Xiaohongshu" title="小红书 · Xiaohongshu"><svg class="icon xiaohongshu" aria-hidden="true"><use href="#i-xiaohongshu"/></svg></a>
     </div>
    </div>
   </div>
@@ -401,6 +405,8 @@ try {
     <a href="https://dblp.org/pid/81/3778-9.html" target="_blank" rel="noopener noreferrer">DBLP</a>
     <a href="https://orcid.org/0009-0005-7577-1648" target="_blank" rel="noopener noreferrer">ORCID</a>
     <a href="https://www.webofscience.com/wos/author/record/GWC-9600-2022" target="_blank" rel="noopener noreferrer">Web of Science</a>
+    <a href="https://space.bilibili.com/382437782" target="_blank" rel="noopener noreferrer"><span lang="en">Bilibili</span><span lang="zh-CN">哔哩哔哩</span></a>
+    <a href="https://www.xiaohongshu.com/user/profile/60f6f400000000000101d7d2" target="_blank" rel="noopener noreferrer"><span lang="en">Xiaohongshu</span><span lang="zh-CN">小红书</span></a>
    </div>
    <footer><span>© Xinyuan Wang · 王新元</span><div><a href="classic.html#-website-visiting-map" target="_blank" rel="noopener noreferrer"><span lang="en">Visitor map</span><span lang="zh-CN">访客地图</span></a><a href="#about-me"><span lang="en">Back to top</span><span lang="zh-CN">返回顶部</span></a></div></footer>
   </div>

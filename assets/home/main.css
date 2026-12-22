@@ -102,6 +102,7 @@ nav>a[aria-current],nav>a:hover,.more>button:hover,.tools button:hover{color:var
 .primary:hover{color:#051123;background:#d1eaff;border-color:#e0f4ff}
 .round{width:45px;padding:0;border-radius:50%}
 .round .icon{width:1.1rem;height:1.1rem}
+.round .icon.xiaohongshu{width:1.85rem}
 /* News & papers */
 .section{padding:60px 0;border-bottom:1px solid var(--line)}
 #news{padding-top:clamp(32px,3.2vw,54px);padding-bottom:48px}
@@ -177,7 +178,7 @@ summary .icon{width:21px;height:21px;transition:transform .2s}
 .mail button:hover{color:var(--blue);background:var(--tint)}
 .mail .icon{width:1.15em}
 #copied{height:1.8rem;font-size:.93rem;color:var(--blue)}
-.profiles{gap:22px;font-size:.97rem;font-weight:570}
+.profiles{flex-wrap:wrap;gap:22px;font-size:.97rem;font-weight:570}
 footer{margin-top:58px;border-top:1px solid var(--border);justify-content:space-between;padding:26px 0;font-size:.93rem;color:var(--dim)}
 footer div{gap:22px}
 footer a{color:var(--body)}
@@ -279,19 +280,22 @@ html:not(.js) :is(.tools,.disclose,.filterbar,.more,#copy){display:none}
  .categories{gap:6px}
  .categories button{font-size:.92rem;padding:8px 11px;background:var(--mist)}
 }
+@media (max-width:640px){
+ .socials .btn:not(.round){padding-inline:8px}
+ .socials a.git{font-size:0;gap:0;width:42px}
+ .socials{gap:5px}
+}
 @media (max-width:540px){
  .categories{display:grid;grid-template-columns:1fr 1fr}
  .categories button{padding-inline:5px;height:100%}
- .socials a.git{font-size:0;gap:0;width:42px}
- .socials{gap:5px}
- .socials .btn:not(.round){padding:8px 12px}
+ .socials{max-width:390px;justify-content:space-between;flex-wrap:nowrap;gap:4px}
+ .socials .btn:not(.round){font-size:0;gap:0;width:42px;padding:0}
  .tools{gap:4px}
  .role{font-size:.95rem;gap:8px}
  .role .local{font-size:.89rem}
  .role .local .icon{display:none}
  .people{grid-template-columns:1fr}
  .contact .mail{flex-wrap:wrap}
- .profiles{flex-wrap:wrap}
  .news-list li{grid-template-columns:95px minmax(0,1fr)}
  .news-list li:after{left:74px;width:7px;height:7px}
  .news-list li:before{left:77px}
@@ -301,31 +305,24 @@ html:not(.js) :is(.tools,.disclose,.filterbar,.more,#copy){display:none}
  .actions{gap:12px}
  .profiles{gap:16px}
 }
-@media (max-width:430px){
- .socials{justify-content:space-between;gap:4px}
- .socials .btn{min-height:39px;font-size:.875rem;gap:5px}
- .socials a.git,.socials a.round{width:39px}
- .socials .btn:not(.round){padding:7px 9px}
- .socials .btn .icon{width:1.05rem;height:1.05rem}
+@media (max-width:360px){
+ .socials .btn{min-height:39px}
+ .socials .btn:not(.round),.socials a.round{width:39px}
 }
 @media (max-width:455px){
  html[lang="en"] .role i{display:none}
  html[lang="en"] .role .local{flex-basis:100%}
  html[lang="en"] .role{gap:5px}
  html[lang="en"] .role .icon,html[lang="en"] .role .local .icon{display:inline-block;width:18px;height:18px}
- .socials .scholar .icon{display:none}
 }
 @media (max-width:400px){
  .role .icon{display:none}
- .socials a.git{width:38px}
- .socials a.btn:not(.round){padding:7px 8px}
  .role .local{font-size:.875rem}
  h2{font-size:1.88rem}
 }
 @media (max-width:369px){
  .role i{display:none}
  .role .local{flex-basis:100%}
- .socials a.btn.primary{font-size:0;gap:0}
  .news-list li{display:block;padding-left:18px}
  .news-list li:after{left:0}
  .news-list li:before{left:3px}
